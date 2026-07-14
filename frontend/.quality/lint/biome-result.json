@@ -1,0 +1,6 @@
+{
+  "tool": "biome",
+  "status": "unavailable",
+  "reason": "biome is not installed or not configured",
+  "report_path": "/repos/thiru1976/frontend/.quality/lint/biome-result.json"
+}

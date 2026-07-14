@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Critical layout fallback - prevents stacking before Tailwind loads */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.app-sidebar {
+  width: 240px;
+  flex-shrink: 0;
+}
+
+.app-main {
+  flex: 1;
+  overflow: auto;
+}
+
+/* Base styles */
+@layer base {
+  body {
+    @apply font-sans antialiased;
+  }
+}
