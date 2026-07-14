@@ -1,0 +1,37 @@
+{
+  "status": "issues_found",
+  "target_path": "/repos/thiru1976/frontend",
+  "requested_linters": [
+    "biome"
+  ],
+  "applicable_linters": [
+    "biome",
+    "djlint"
+  ],
+  "selected_linters": [
+    "biome"
+  ],
+  "message": "All findings, including any findings omitted from the inline response, are available in the report files listed under `report_paths`.",
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "total_findings": 0,
+    "inline_findings": 0,
+    "remaining_findings": 0,
+    "linters_run": 1,
+    "linters_with_issues": 0,
+    "linters_unavailable": 1
+  },
+  "by_tool": {
+    "biome": {
+      "status": "unavailable",
+      "reason": "biome is not installed or not configured",
+      "report_path": "/repos/thiru1976/frontend/.quality/lint/biome-result.json"
+    }
+  },
+  "report_dir": "/repos/thiru1976/frontend/.quality/lint",
+  "report_paths": {
+    "summary": "/repos/thiru1976/frontend/.quality/lint/summary.json",
+    "biome": "/repos/thiru1976/frontend/.quality/lint/biome-result.json"
+  }
+}

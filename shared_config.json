@@ -1,0 +1,31 @@
+{
+  "api": {
+    "base_path": "/api/v1",
+    "backend_host": "localhost",
+    "default_backend_port": 9000,
+    "default_frontend_port": 5173,
+    "backend_port": 9000,
+    "frontend_port": 5173
+  },
+  "auth": {
+    "storage_key": "auth_token",
+    "token_type": "Bearer",
+    "login_request": {
+      "field_names": {
+        "username": "username",
+        "password": "password"
+      }
+    },
+    "login_response": {
+      "field_names": {
+        "token": "access_token",
+        "token_type": "token_type",
+        "user": "user"
+      }
+    }
+  },
+  "pagination": {
+    "default_page_size": 20,
+    "max_page_size": 100
+  }
+}

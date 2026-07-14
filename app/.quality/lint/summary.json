@@ -1,0 +1,289 @@
+{
+  "status": "issues_found",
+  "target_path": "/repos/thiru1976/app",
+  "requested_linters": [
+    "ruff"
+  ],
+  "applicable_linters": [
+    "ruff"
+  ],
+  "selected_linters": [
+    "ruff"
+  ],
+  "message": "All findings, including any findings omitted from the inline response, are available in the report files listed under `report_paths`.",
+  "summary": {
+    "errors": 156,
+    "warnings": 0,
+    "total_findings": 156,
+    "inline_findings": 30,
+    "remaining_findings": 126,
+    "linters_run": 1,
+    "linters_with_issues": 1,
+    "linters_unavailable": 0
+  },
+  "by_tool": {
+    "ruff": {
+      "status": "issues_found",
+      "errors": 156,
+      "warnings": 0,
+      "total_findings": 156,
+      "inline_findings": 30,
+      "remaining_findings": 126,
+      "files": [
+        {
+          "path": "/repos/thiru1976/app/api/audit.py",
+          "findings": [
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 19,
+              "column": 24,
+              "code": "B008"
+            },
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 20,
+              "column": 26,
+              "code": "B008"
+            }
+          ]
+        },
+        {
+          "path": "/repos/thiru1976/app/api/auth.py",
+          "findings": [
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 18,
+              "column": 24,
+              "code": "B008"
+            },
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 19,
+              "column": 33,
+              "code": "B008"
+            }
+          ]
+        },
+        {
+          "path": "/repos/thiru1976/app/api/dependencies.py",
+          "findings": [
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 35,
+              "column": 41,
+              "code": "B008"
+            },
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 54,
+              "column": 49,
+              "code": "B008"
+            },
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 55,
+              "column": 33,
+              "code": "B008"
+            },
+            {
+              "msg": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling",
+              "line": 82,
+              "column": 9,
+              "code": "B904"
+            },
+            {
+              "msg": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling",
+              "line": 87,
+              "column": 9,
+              "code": "B904"
+            },
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 93,
+              "column": 39,
+              "code": "B008"
+            }
+          ]
+        },
+        {
+          "path": "/repos/thiru1976/app/api/exceptions.py",
+          "findings": [
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 24,
+              "column": 24,
+              "code": "B008"
+            },
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 25,
+              "column": 26,
+              "code": "B008"
+            }
+          ]
+        },
+        {
+          "path": "/repos/thiru1976/app/api/records.py",
+          "findings": [
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 19,
+              "column": 24,
+              "code": "B008"
+            },
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 20,
+              "column": 26,
+              "code": "B008"
+            }
+          ]
+        },
+        {
+          "path": "/repos/thiru1976/app/api/runs.py",
+          "findings": [
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 23,
+              "column": 24,
+              "code": "B008"
+            },
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 24,
+              "column": 26,
+              "code": "B008"
+            },
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 47,
+              "column": 24,
+              "code": "B008"
+            },
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 48,
+              "column": 26,
+              "code": "B008"
+            },
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 76,
+              "column": 24,
+              "code": "B008"
+            },
+            {
+              "msg": "Do not perform function call `Depends` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable",
+              "line": 77,
+              "column": 26,
+              "code": "B008"
+            }
+          ]
+        },
+        {
+          "path": "/repos/thiru1976/app/config.py",
+          "findings": [
+            {
+              "msg": "Blank line contains whitespace",
+              "line": 73,
+              "column": 1,
+              "code": "W293"
+            }
+          ]
+        },
+        {
+          "path": "/repos/thiru1976/app/main.py",
+          "findings": [
+            {
+              "msg": "Blank line contains whitespace",
+              "line": 21,
+              "column": 1,
+              "code": "W293"
+            },
+            {
+              "msg": "Blank line contains whitespace",
+              "line": 26,
+              "column": 1,
+              "code": "W293"
+            }
+          ]
+        },
+        {
+          "path": "/repos/thiru1976/app/orchestration/run_coordinator.py",
+          "findings": [
+            {
+              "msg": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling",
+              "line": 154,
+              "column": 13,
+              "code": "B904"
+            }
+          ]
+        },
+        {
+          "path": "/repos/thiru1976/app/parsers/input_137_parser.py",
+          "findings": [
+            {
+              "msg": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling",
+              "line": 54,
+              "column": 17,
+              "code": "B904"
+            }
+          ]
+        },
+        {
+          "path": "/repos/thiru1976/app/parsers/output_187_formatter.py",
+          "findings": [
+            {
+              "msg": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling",
+              "line": 128,
+              "column": 13,
+              "code": "B904"
+            },
+            {
+              "msg": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling",
+              "line": 217,
+              "column": 13,
+              "code": "B904"
+            }
+          ]
+        },
+        {
+          "path": "/repos/thiru1976/app/rules/def_rules.py",
+          "findings": [
+            {
+              "msg": "Blank line contains whitespace",
+              "line": 16,
+              "column": 1,
+              "code": "W293"
+            },
+            {
+              "msg": "Blank line contains whitespace",
+              "line": 20,
+              "column": 1,
+              "code": "W293"
+            }
+          ]
+        },
+        {
+          "path": "/repos/thiru1976/app/rules/dom_wh_rules.py",
+          "findings": [
+            {
+              "msg": "Blank line contains whitespace",
+              "line": 16,
+              "column": 1,
+              "code": "W293"
+            }
+          ]
+        }
+      ],
+      "report_path": "/repos/thiru1976/app/.quality/lint/ruff-result.json",
+      "truncated": true
+    }
+  },
+  "report_dir": "/repos/thiru1976/app/.quality/lint",
+  "report_paths": {
+    "summary": "/repos/thiru1976/app/.quality/lint/summary.json",
+    "ruff": "/repos/thiru1976/app/.quality/lint/ruff-result.json"
+  },
+  "truncated": true
+}
